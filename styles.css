@@ -1,0 +1,22 @@
+body{
+    background-color: lightgoldenrodyellow;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.description-style, .list-style{
+    background-color: honeydew;
+    color: brown;
+    outline: 2px solid brown;
+    padding: 10px;
+}
+.list-style{
+    padding-left: 30px;
+}
+
+ol, ul{
+    padding: 10px;
+}
+
+.center{
+    text-align: center;
+}
